@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wsheal"
+version = "0.1.0"
+description = "Auto-healing websocket client for Python"
+authors = [
+  {name = "Amir"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+  "websockets>=12.0"
+]
+
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
